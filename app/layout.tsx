@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Lista",
+  title: "ai-tabnews",
 };
 
 export default function RootLayout({
