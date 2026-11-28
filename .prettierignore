@@ -1,0 +1,7 @@
+# Vendored agent skills
+.agents
+.claude
+
+# Lockfiles
+package-lock.json
+skills-lock.json
