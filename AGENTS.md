@@ -9,6 +9,7 @@ Next.js app using the App Router, React, and TypeScript.
 - `npm run dev` — local development
 - `npm run build` — production build
 - `npm start` — run the production build
+- `npm test` — build, start the server, run Vitest tests in `tests/`, then stop the server
 
 ## Conventions
 
