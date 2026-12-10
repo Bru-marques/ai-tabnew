@@ -1,4 +1,4 @@
-name: Tests
+name: Vitest
 
 on:
   pull_request:
@@ -11,8 +11,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  test:
-    name: Tests
+  vitest:
+    name: Vitest
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
